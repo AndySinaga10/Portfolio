@@ -47,6 +47,26 @@ h4 {
   outline-offset: 3px;
 }
 
+/*
+ * Autofill. Chrome and Safari force a light background and dark text on autofilled
+ * fields through !important rules in the browser stylesheet, which a normal
+ * `background: transparent` cannot beat. Delaying the background transition by
+ * ~7 days keeps the field's own transparent background, and delaying `color` the
+ * same way keeps the focus ring (which follows `color`) from turning black. The
+ * text colour is set with -webkit-text-fill-color, which the browser does not
+ * override.
+ */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:autofill {
+  -webkit-text-fill-color: var(--color-cream);
+  caret-color: var(--color-cream);
+  transition:
+    background-color 600000s 0s,
+    color 600000s 0s;
+}
+
 summary {
   cursor: pointer;
   list-style: none;

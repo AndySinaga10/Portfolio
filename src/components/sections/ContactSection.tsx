@@ -56,7 +56,7 @@ export default function ContactSection() {
   };
 
   const fieldClass =
-    "w-full border-b-2 border-cream bg-transparent py-3 text-lg text-cream placeholder:text-cream/70 transition-colors hover:border-coral focus:border-coral focus:outline-none disabled:opacity-60";
+    "w-full border-b-2 border-cream bg-transparent px-4 py-3 text-lg text-cream placeholder:text-cream/70 transition-colors hover:border-coral focus:border-coral focus:outline-none disabled:opacity-60";
   const labelClass = "text-xs font-bold uppercase tracking-widest";
 
   return (
