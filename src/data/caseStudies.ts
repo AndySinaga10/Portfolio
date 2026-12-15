@@ -1,5 +1,14 @@
+export type ProjectKind = "case-study" | "highlight";
+
+export const kindLabels: Record<ProjectKind, { name: string; cta: string }> = {
+  "case-study": { name: "Case study", cta: "Read case study" },
+  highlight: { name: "Project highlight", cta: "View project highlight" },
+};
+
 export interface CaseStudy {
   slug: string;
+  /** A full UX case study, or a project highlight that shows the work without the full process. */
+  kind: ProjectKind;
   title: string;
   company: string;
   description: string;
@@ -14,6 +23,7 @@ export interface CaseStudy {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "pashouses",
+    kind: "highlight",
     title: "Pashouses PropTech App",
     company: "Pashouses",
     description:
@@ -25,6 +35,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "nadi-refund",
+    kind: "case-study",
     title: "Nadi Refund System",
     company: "Nadi Healthcare",
     description:
@@ -32,10 +43,11 @@ export const caseStudies: CaseStudy[] = [
     image: "/og/nadi-refund.jpg",
     imageAlt: "Nadi refund system UX case study shown on four phone screens",
     period: "2022-08",
-    lastModified: "2026-11-08",
+    lastModified: "2026-12-15",
   },
   {
     slug: "nadi-highlight",
+    kind: "highlight",
     title: "MyPharma App & Dashboard",
     company: "Nadi Healthcare",
     description:
@@ -44,6 +56,18 @@ export const caseStudies: CaseStudy[] = [
     imageAlt: "MyPharma medical e-commerce mobile app screens for Nadi Healthcare",
     period: "2022-04",
     lastModified: "2026-11-08",
+  },
+  {
+    slug: "nle-multi-destination",
+    kind: "case-study",
+    title: "NLE Multi Destination",
+    company: "National Logistic Ecosystem",
+    description:
+      "UX case study by Andi Yusup Sinaga: redesigning multi-destination truck search and results for Bea Cukai's National Logistics Ecosystem website and mobile app.",
+    image: "/og/nle-multi-destination.jpg",
+    imageAlt: "NLE multi-destination UX case study cover with logistics search screens",
+    period: "2021-11",
+    lastModified: "2026-12-15",
   },
 ];
 

@@ -3,7 +3,7 @@ import { caseStudies } from "@/data/caseStudies";
 import { SITE_URL } from "@/lib/site";
 
 // Date the homepage content last changed. Update it when editing the homepage.
-const homeLastModified = "2026-11-08";
+const homeLastModified = "2026-12-15";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

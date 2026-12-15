@@ -16,7 +16,7 @@ export default function HeroSection() {
     <MotionConfig reducedMotion="user">
       <section
         id="about"
-        className="relative isolate flex flex-col overflow-hidden bg-plum text-cream lg:block lg:h-svh lg:min-h-[720px]"
+        className="relative isolate flex flex-col overflow-hidden bg-plum text-cream lg:sticky lg:top-[min(0px,calc(100svh-720px))] lg:block lg:h-svh lg:min-h-[720px]"
       >
         {/* Poster word: sits behind the portrait. It and the portrait only slide in, since fading them delays the largest paint. */}
         <motion.div

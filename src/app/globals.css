@@ -20,7 +20,6 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
-  overflow-x: hidden;
   text-size-adjust: 100%;
   -webkit-text-size-adjust: 100%;
 }
@@ -30,7 +29,6 @@ body {
   color: var(--color-plum);
   font-family: var(--font-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
   width: 100%;
   min-height: 100%;
 }

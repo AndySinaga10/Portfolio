@@ -6,10 +6,10 @@ import CaseStudyExtras from "@/components/product/CaseStudyExtras";
 import { getCaseStudy } from "@/data/caseStudies";
 
 const study = getCaseStudy("nadi-highlight");
-const ogTitle = `${study.title} Case Study | Andi Yusup Sinaga`;
+const ogTitle = `${study.title} Project Highlight | Andi Yusup Sinaga`;
 
 export const metadata: Metadata = {
-  title: `${study.title} Case Study`,
+  title: `${study.title} Project Highlight`,
   description: study.description,
   alternates: { canonical: "/projects/nadi-highlight" },
   openGraph: {

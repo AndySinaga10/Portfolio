@@ -148,7 +148,7 @@ export default function RootLayout({ children }: LayoutProps) {
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning className={`${satoshi.variable} ${cabinetGrotesk.variable} h-full antialiased`}>
       <body
         suppressHydrationWarning
-        className="min-h-full flex flex-col bg-cream text-plum overflow-x-hidden selection:bg-coral selection:text-plum"
+        className="min-h-full flex flex-col bg-cream text-plum selection:bg-coral selection:text-plum"
       >
         <script
           type="application/ld+json"

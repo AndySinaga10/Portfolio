@@ -69,6 +69,27 @@ const ideations = [
   },
 ];
 
+// Slides of the full case study, in order, rendered from the PDF into public/case-studies/nadi-refund.
+const caseStudyPages = [
+  "Cover, Refund System for Nadi Health (MVP)",
+  "Project overview, role and responsibilities",
+  "The problem, the goal and my design process",
+  "Affinity diagram",
+  "Pain points, gains and problem solving",
+  "User flow across user, warehouse admin, finance admin and Nadi system",
+  "Ideation: order detail before and after",
+  "Ideation: pickup and refund notifications",
+  "Ideation: partial product refund",
+  "Lo-fi design: order detail and iteration",
+  "Lo-fi design: order detail and refund status mobile",
+  "Final design: order detail",
+  "Final design: refund status and bank account input",
+  "Final design: refund status with refund evidence",
+  "Final design: refund dashboard list",
+  "Final design: refund dashboard detail",
+  "Another project shot",
+];
+
 function SectionLabel({
   as: Tag = "h2",
   children,
@@ -266,15 +287,18 @@ export default function NadiRefundProjectPage() {
 
         <section>
           <SectionLabel>Full Case Study</SectionLabel>
-          <div className="relative w-full overflow-hidden bg-plum-deep">
-            <Image
-              src="/nadi-refund-case-study-v2.jpg"
-              alt="Nadi refund system full case study — affinity diagram, pain points, user flow, lo-fi and final designs for mobile and admin dashboard"
-              width={1600}
-              height={18189}
-              sizes="(max-width: 768px) 100vw, 1024px"
-              className="w-full h-auto"
-            />
+          <div className="flex flex-col gap-4 sm:gap-6">
+            {caseStudyPages.map((title, i) => (
+              <Image
+                key={title}
+                src={`/case-studies/nadi-refund/page-${String(i + 1).padStart(2, "0")}.jpg`}
+                alt={`Nadi refund system case study, slide ${i + 1} of ${caseStudyPages.length}: ${title}`}
+                width={1600}
+                height={2000}
+                sizes="(max-width: 1024px) 100vw, 1024px"
+                className="w-full h-auto bg-plum-deep"
+              />
+            ))}
           </div>
         </section>
 
